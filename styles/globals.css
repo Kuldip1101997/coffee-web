@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  /* background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb)); */
+}
+
+@font-face {
+  font-family: 'BtterRose';
+  src: url('/font/FontsFree-Net-Bitter-Rose.ttf');
+}
+
+@font-face {
+  font-family: 'Chillax';
+  src: url('/font/Chillax-Regular.otf');
+}
+
+@font-face {
+  font-family: 'AbhayaLibreExtraBold';
+  src: url('/font/Abhaya_Libre');
+}
+
+
+
+.btterRose {
+  font-family: 'BtterRose'
+}
+
+.abhayaLibre {
+  font-family: 'Abhaya Libre ExtraBold'
+}
+
+.Chillax {
+  font-family: 'Chillax'
+}
+
+.react-multiple-carousel__arrow--right {
+  right: calc(0%) !important;
+  background: white !important;
+
+}
+
+.react-multiple-carousel__arrow::before {
+  color: black !important;
+
+}
+
+.react-multiple-carousel__arrow--left {
+  left: calc(0%) !important;
+  background: white !important;
+}
+
+.slider {
+  margin: 0 20px;
+  overflow: "hidden";
+  padding: 0px;
+}
+
+.slider img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* .react-multi-carousel-list {
+  padding: 0rem 0 2rem 0;
+} */
+
+.custom-dot-list-style button {
+  border: none;
+  background: rgb(255, 68, 68);
+}
+
+.react-multi-carousel-dot.react-multi-carousel-dot--active button {
+  background: rgb(255, 68, 68) !important;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  color: white !important;
+  background-color: white !important;
+  border-radius: 2px !important;
+}
+
+@layer utilities {
+  @variants responsive {
+
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+    }
+  }
+}
